@@ -1,0 +1,4 @@
+RESULT: BUG REPRODUCED
+Zeek version: 9.0.0
+dns_A_reply: bar.com -> 1.2.3.4
+dns.log: example.com -> 1.2.3.4

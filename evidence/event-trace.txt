@@ -1,0 +1,4 @@
+dns_request | query=foo.com | qtype=1 | qclass=1
+dns_request | query=bar.com | qtype=1 | qclass=1
+dns_request | query=example.com | qtype=1 | qclass=1
+dns_A_reply | answer_name=bar.com | address=1.2.3.4

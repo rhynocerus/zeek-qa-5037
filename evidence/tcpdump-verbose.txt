@@ -1,0 +1,5 @@
+reading from file fixtures/dns-three-questions-one-answer.pcap, link-type IPV4 (Raw IPv4), snapshot length 65535
+22:46:37.631639 IP (tos 0x0, ttl 64, id 1, offset 0, flags [none], proto UDP (17), length 83)
+    192.168.1.10.12345 > 8.8.8.8.53: [udp sum ok] 43690+ [3q] A? foo.com. A? bar.com. A? example.com. (55)
+22:46:37.636639 IP (tos 0x0, ttl 64, id 1, offset 0, flags [none], proto UDP (17), length 106)
+    8.8.8.8.53 > 192.168.1.10.12345: [udp sum ok] 43690 [3q] q: A? foo.com., q: A? bar.com., q: A? example.com. 1/0/0 bar.com. A 1.2.3.4 (78)

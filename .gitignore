@@ -1,0 +1,10 @@
+# Local test material
+fixtures/*.pcap
+fixtures/*.pcap.gz
+
+# Zeek-generated logs
+output/
+*.log
+
+# Misc
+*.tmp

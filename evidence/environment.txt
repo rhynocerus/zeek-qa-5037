@@ -1,0 +1,18 @@
+Zeek QA reproduction for zeek/zeek#5037
+
+2026-09-21T21:46:02+02:00
+
+Linux 6.8.0-139-generic x86_64 GNU/Linux
+NAME="Linux Mint"
+VERSION="22.1 (Xia)"
+VERSION_ID="22.1"
+ARCH=x86_64
+TERM=xterm-256color
+SHELL=/bin/bash
+ext4
+
+/opt/zeek/bin/zeek version 9.0.0
+tcpdump version 4.99.4
+libpcap version 1.10.4 (with TPACKET_V3)
+Python 3.12.3
+git version 2.43.0
